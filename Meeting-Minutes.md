@@ -1,0 +1,5 @@
+This is a collection of the minutes taken at each formal meeting for this Senior Seminar group. Each section is dated and includes a list of members present.
+
+## 02/12/2020
+### Member Present: Jordan Berkompas, Jared Cline, Brady Davis, Daniel Millson, Daniel Milstead, Austin Youngerman
+During this meeting, we discussed the details of the contract, including the foundation of how the group will communicate and work during this semester. Additionally, we began discussing details for the pitch presentation of the project.
