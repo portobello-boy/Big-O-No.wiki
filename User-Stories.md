@@ -32,6 +32,7 @@ Daniel Milstead:
 * I am an avid user and would like to be able to export all of my circuits at once.  
 * I am someone learning about circuits and want to see/use popular circuits like clocks, JK flip-flops, etc
 * I am a student learning about logic gates and I want to know if I made an error attaching inputs/outputs
+
 Austin Youngerman:
 * I am a student and I want to simulate a multiplexer to split/condense variables.
 * I am a teacher and I want to be able to scale the display to present different parts of it to my students.
