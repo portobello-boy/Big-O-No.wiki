@@ -13,4 +13,4 @@ Questions: What language is best? Browser based - Python Flask vs JavaScript Nod
 Decided on a group name. Discussed who is doing which user stories and listed them in the user stories tab in github. Began the paper prototype. Started planning how the website will initially look.
 Technologies used: JSON 
 
-Meeting time: 3:20-
+Meeting time: 3:20-5:50
