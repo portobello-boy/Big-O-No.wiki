@@ -13,7 +13,7 @@ Overall notes on the expectations for this project.
   - have new components to add on (created by user and saved)
   - (all built with boolean expressions or w/ code)
   - generate boolean expressions based off of the circuits
-  - Drawing out circuits with straight lines, all should be planar!
+  - Drawing out circuits with straight lines, test if planar
   - simulate circuits (having a clock) (also stages)
   - handling a flip-flop circuit
   - have buses for 1+ bits at a time
