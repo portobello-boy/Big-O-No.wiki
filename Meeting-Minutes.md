@@ -10,6 +10,6 @@ Questions: What language is best? Browser based - Python Flask vs JavaScript Nod
 
 ## 02/16/2020
 ### Member Present: Jordan Berkompas, Jared Cline, Brady Davis, Daniel Millson, Daniel Milstead
-Argued about how to spell cuties for 10 minutes. Decided on Big O(no!) for the group name.
+Decided on a group name. Discussed user stories and who is writing which user stories.
 
 Meeting time: 3:20-
