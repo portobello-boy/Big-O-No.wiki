@@ -1,9 +1,9 @@
 Jordan Berkompas:
-* I am a student and I want to see how to make a certain circuit (like JK flip-flop).
-* I am a student and I want to see my saved circuits.
-* I am a teacher and I want to send out a certain circuit to my students as a handout.
-* I am a teacher and I want to save certain portions of the circuit for studying later.(taking picture
-* I am a student and I want to see if my circuit works with inputs
+* I am a student and I want to see how to make certain circuits.
+* I am a professor and I want to see pre-made circuits broken down into the individual gates.
+* I am a user and I want to run my circuit indefinitely to see how my clock affects the circuit, and change the speed of automation 
+* I am a user and I want to specify how long I had the circuit to run.
+* I am a user and want to see the boolean expressions made by my circuit. 
 
 Jared Cline:
 * I am visually impaired and would like to modify the UI to suit my needs.
