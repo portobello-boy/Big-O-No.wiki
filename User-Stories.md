@@ -4,34 +4,32 @@ Jordan Berkompas:
 *
 *
 *
-
-
 Jared Cline:
-*
+* blagh
 *
 *
 *
 *
 Brady Davis:
-*
+* blagh
 *
 *
 *
 *
 Daniel Millson:
-*
+* blagh
 *
 *
 *
 *
 Daniel Milstead:
-*
+* blagh
 *
 *
 *
 *
 Austin Youngerman:
-*
+* blagh
 *
 *
 *
