@@ -12,7 +12,7 @@ Jared Cline:
 *
 *
 Brady Davis:
-* blagh
+* I am a professor and I want to be able to grade assignments quickly and efficiently by loading circuits and testing them.
 *
 *
 *
