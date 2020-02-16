@@ -24,9 +24,9 @@ Daniel Millson:
 *
 *
 Daniel Milstead:
-* blagh
-*
-*
+* I am an electrical engineer and I want to present my circuits to my customer.
+* I am an electrical engineer and I want to test the circuits that I am using in a product.
+* 
 *
 *
 Austin Youngerman:
