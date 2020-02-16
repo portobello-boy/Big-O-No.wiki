@@ -4,6 +4,7 @@ Jordan Berkompas:
 * I am a teacher and I want to send out a certain circuit to my students as a handout.
 * I am a teacher and I want to save certain portions of the circuit for studying later.(taking picture
 * I am a student and I want to see if my circuit works with inputs
+
 Jared Cline:
 * blagh
 *
