@@ -10,6 +10,6 @@ Questions: What language is best? Browser based - Python Flask vs JavaScript Nod
 
 ## 02/16/2020
 ### Member Present: Jordan Berkompas, Jared Cline, Brady Davis, Daniel Millson, Daniel Milstead, Austin Youngerman
-Decided on a group name. Discussed user stories and who is writing which user stories.
+Decided on a group name. Discussed who is doing which user stories. Began the paper prototype.
 
 Meeting time: 3:20-
