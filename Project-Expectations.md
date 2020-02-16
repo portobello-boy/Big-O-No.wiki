@@ -1,0 +1,24 @@
+Overall notes on the expectations for this project.
+
+**Theme:**
+ Logic Sim, to be used for teaching and building logic circuits
+ - potential classes used in: 121, 175, 201
+
+**Wants:**
+* cross-platform capabilities
+* GUI
+* Ability to draw circuits, adding gates to already built circuits
+  - able to vary number of inputs
+  - can change and inspect input values
+  - have new components to add on (created by user and saved)
+  - (all built with boolean expressions or w/ code)
+  - generate boolean expressions based off of the circuits
+  - Drawing out circuits with straight lines, all should be planar!
+  - simulate circuits (having a clock) (also stages)
+  - handling a flip-flop circuit
+  - have buses for 1+ bits at a time
+  - Generate Truth Tables!
+    - specify which inputs
+    - output to LaTeX into PDF
+* Simulating circuits from the command line (simple text storage)
+* Export circuits in SVG and PDF formats
