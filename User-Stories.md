@@ -13,8 +13,8 @@ Jared Cline:
 *
 Brady Davis:
 * I am a professor and I want to be able to grade assignments quickly and efficiently by loading circuits and testing them.
-*
-*
+* I am an engineer and I would like to test my inputs and outputs.
+* I am an engineer and I want to be able to build prototypes for potential projects.
 *
 *
 Daniel Millson:
