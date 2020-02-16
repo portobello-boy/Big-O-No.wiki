@@ -9,7 +9,7 @@ Meeting time: 6-7pm
 Questions: What language is best? Browser based - Python Flask vs JavaScript Node?
 
 ## 02/16/2020
-### Member Present: Jordan Berkompas, Jared Cline, Brady Davis, Daniel Millson, Daniel Milstead
+### Member Present: Jordan Berkompas, Jared Cline, Brady Davis, Daniel Millson, Daniel Milstead, Austin Youngerman
 Decided on a group name. Discussed user stories and who is writing which user stories.
 
 Meeting time: 3:20-
