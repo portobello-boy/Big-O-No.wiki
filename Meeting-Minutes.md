@@ -3,6 +3,7 @@ This is a collection of the minutes taken at each formal meeting for this Senior
 ## 02/12/2020
 ### Member Present: Jordan Berkompas, Jared Cline, Brady Davis, Daniel Millson, Daniel Milstead, Austin Youngerman
 During this meeting, we discussed the details of the contract, including the foundation of how the group will communicate and work during this semester. Additionally, we began discussing details for the pitch presentation of the project.
+
 Meeting time: 6-7pm
 
 Questions: What language is best? Browser based - Python Flask vs JavaScript Node?
