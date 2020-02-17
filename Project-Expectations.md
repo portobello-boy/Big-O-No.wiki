@@ -7,6 +7,8 @@ Overall notes on the expectations for this project.
 **Wants:**
 * cross-platform capabilities
 * GUI
+  - browser based
+
 * Ability to draw circuits, adding gates to already built circuits
   - able to vary number of inputs
   - can change and inspect input values
