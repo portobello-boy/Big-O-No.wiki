@@ -29,6 +29,6 @@ Meeting time: 3:50-4:20pm
 
 ## 02/24/2020
 ### Members Present: Jordan Berkompas, Jared Cline, Brady Davis, Daniel Millson, Daniel Milstead, Austin Youngerman
-Added tasks to the backlog.
+Added tasks to the backlog. Shared resources on NodeJS.
 
-Meeting time: 5:30-
+Meeting time: 5:30-6:40pm
