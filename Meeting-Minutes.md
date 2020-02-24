@@ -13,19 +13,19 @@ Questions: What language is best? Browser based - Python Flask vs JavaScript Nod
 Decided on a group name. Discussed who is doing which user stories and listed them in the user stories tab in github. Began the paper prototype. Started planning how the website will initially look.
 Technologies used: JSON, either Python Flask or JavaScript Node
 
-Meeting time: 3:20-5:50 and 6:45-7:30
+Meeting time: 3:20-5:50pm and 6:45-7:30pm
 
 ## 02/17/2020
 ### Members Present: Jordan Berkompas, Jared Cline, Brady Davis, Daniel Millson, Daniel Milstead, Austin Youngerman
 Created slides for the pitch and discussed presentation.
 
-Meeting time: 5:30-7:10
+Meeting time: 5:30-7:10pm
 
 ## 02/18/2020
 ### Members Present: Jordan Berkompas, Jared Cline, Brady Davis, Daniel Millson, Daniel Milstead, Austin Youngerman
 Cleaned up slides and finalized technologies we plan to use.
 
-Meeting time: 3:50-4:20
+Meeting time: 3:50-4:20pm
 
 ## 02/24/2020
 ### Members Present: Jordan Berkompas, Jared Cline, Brady Davis, Daniel Millson, Daniel Milstead, Austin Youngerman
