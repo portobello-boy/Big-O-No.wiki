@@ -43,4 +43,4 @@ Meeting time: 6:30-8:00pm
 ### Members Present: Jordan Berkompas, Jared Cline, Brady Davis, Daniel Millson, Daniel Milstead, Austin Youngerman
 Placed DB into backlog. Discussed tasks for this week leading up to checkpoint on Friday.
 
-Meeting time: 5:30-
+Meeting time: 5:30-6:30pm
