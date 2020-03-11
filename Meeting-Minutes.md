@@ -50,4 +50,12 @@ Meeting time: 5:30-6:30pm
 ### Members Present: Jordan Berkompas, Jared Cline, Brady Davis, Daniel Millson, Daniel Milstead, Austin Youngerman
 Created function genVals which generates values for each variable given.
 
+Handling parse tree, reducing a boolean expression down to its smallest components to then evaluate it;
+Whole group contributed to code in upsurge/backend.
+
+Assigned people to create unit tests for generating tables and parsing through bool exps.
+
+For future reference:
+Need to check for parentheses in each statement
+
 Meeting time: 5:30-
