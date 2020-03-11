@@ -44,3 +44,10 @@ Meeting time: 6:30-8:00pm
 Placed DB into backlog. Discussed tasks for this week leading up to checkpoint on Friday.
 
 Meeting time: 5:30-6:30pm
+
+
+## 03/11/2020
+### Members Present: Jordan Berkompas, Jared Cline, Brady Davis, Daniel Millson, Daniel Milstead, Austin Youngerman
+Created function genVals which generates values for each variable given.
+
+Meeting time: 5:30-
