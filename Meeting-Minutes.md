@@ -58,4 +58,4 @@ Assigned people to create unit tests for generating tables and parsing through b
 For future reference:
 Need to check for parentheses in each statement
 
-Meeting time: 5:30-
+Meeting time: 5:30-8:00pm
