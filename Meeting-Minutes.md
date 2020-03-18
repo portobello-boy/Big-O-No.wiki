@@ -59,3 +59,24 @@ For future reference:
 Need to check for parentheses in each statement
 
 Meeting time: 5:30-8:00pm
+
+## 03/16/2020
+### Members Present: Jordan Berkompas, Jared Cline, Brady Davis, Daniel Millson, Daniel Milstead, Austin Youngerman
+
+
+
+Meeting time: 6:30-8:00pm
+
+## 03/17/2020
+### Members Present: Jordan Berkompas, Jared Cline, Brady Davis, Daniel Millson, Daniel Milstead, Austin Youngerman
+
+Created new tasks and split into groups for frontend and backend.
+
+Meeting time: 3:30-5:00pm
+
+## 03/18/2020
+### Members Present: Jordan Berkompas, Jared Cline, Brady Davis, Daniel Millson, Daniel Milstead
+
+Added more tasks to Kanban board. Began work on user guide. Worked on menu bar.
+
+Meeting time: 4:00-5:00pm
