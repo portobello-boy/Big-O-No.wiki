@@ -63,8 +63,6 @@ Meeting time: 5:30-8:00pm
 ## 03/16/2020
 ### Members Present: Jordan Berkompas, Jared Cline, Brady Davis, Daniel Millson, Daniel Milstead, Austin Youngerman
 
-
-
 Meeting time: 6:30-8:00pm
 
 ## 03/17/2020
@@ -80,3 +78,24 @@ Meeting time: 3:30-5:00pm
 Added more tasks to Kanban board. Began work on user guide. Worked on menu bar.
 
 Meeting time: 4:00-5:00pm
+
+## 03/24/2020
+### Members Present: Jordan Berkompas, Jared Cline, Brady Davis, Daniel Millson, Daniel Milstead
+
+Started looking at team Cython's code and testing.
+
+Meeting time: 3:30-5:00pm
+
+## 03/26/2020
+### Members Present: Jordan Berkompas, Jared Cline, Brady Davis, Daniel Millson, Daniel Milstead
+
+Covered recently completed tasks and updated the Kanban Board.
+
+Meeting time: 3:30-5:00pm
+
+## 03/30/2020
+### Members Present: Jordan Berkompas, Jared Cline, Brady Davis, Daniel Millson, Daniel Milstead
+
+Finished testing for team Cython's code and created a pdf write-up of our testing results.
+
+Meeting time: 3:30-5:00pm
